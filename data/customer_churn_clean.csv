@@ -1,0 +1,16 @@
+customer_id,gender,age,tenure_months,tenure_band,subscription_type,monthly_charges,total_charges,expected_total_charges,total_charges_gap,contract_type,support_tickets,ticket_band,payment_method,churn,churn_flag
+CUST-1001,Female,34,12,7-12 months,Basic,49.99,599.88,599.88,0.0,Month-to-Month,3,3-4 tickets,Credit Card,Yes,1
+CUST-1002,Male,45,24,13-24 months,Pro,79.99,1919.76,1919.76,0.0,One Year,1,1-2 tickets,Bank Transfer,No,0
+CUST-1003,Female,29,6,0-6 months,Basic,49.99,299.94,299.94,0.0,Month-to-Month,5,5+ tickets,UPI,Yes,1
+CUST-1004,Male,52,36,25+ months,Enterprise,149.99,5399.64,5399.64,0.0,Two Year,0,0 tickets,Credit Card,No,0
+CUST-1005,Female,41,8,7-12 months,Pro,79.99,639.92,639.92,0.0,Month-to-Month,4,3-4 tickets,Debit Card,Yes,1
+CUST-1006,Male,31,18,13-24 months,Basic,49.99,899.82,899.82,0.0,One Year,2,1-2 tickets,UPI,No,0
+CUST-1007,Female,23,3,0-6 months,Basic,49.99,149.97,149.97,0.0,Month-to-Month,6,5+ tickets,Credit Card,Yes,1
+CUST-1008,Male,60,48,25+ months,Enterprise,149.99,7199.52,7199.52,0.0,Two Year,1,1-2 tickets,Bank Transfer,No,0
+CUST-1009,Female,38,15,13-24 months,Pro,79.99,1199.85,1199.85,0.0,One Year,2,1-2 tickets,Credit Card,No,0
+CUST-1010,Male,27,4,0-6 months,Basic,49.99,199.96,199.96,0.0,Month-to-Month,4,3-4 tickets,UPI,Yes,1
+CUST-1011,Female,49,30,25+ months,Enterprise,149.99,4499.7,4499.7,0.0,Two Year,0,0 tickets,Credit Card,No,0
+CUST-1012,Male,33,14,13-24 months,Pro,79.99,1119.86,1119.86,0.0,Month-to-Month,3,3-4 tickets,Debit Card,Yes,1
+CUST-1013,Female,55,22,13-24 months,Basic,49.99,1099.78,1099.78,0.0,One Year,1,1-2 tickets,Bank Transfer,No,0
+CUST-1014,Male,26,2,0-6 months,Basic,49.99,99.98,99.98,0.0,Month-to-Month,5,5+ tickets,UPI,Yes,1
+CUST-1015,Female,43,40,25+ months,Enterprise,149.99,5999.6,5999.6,0.0,Two Year,1,1-2 tickets,Credit Card,No,0

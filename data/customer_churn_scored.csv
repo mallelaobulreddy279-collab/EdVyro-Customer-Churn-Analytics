@@ -1,0 +1,16 @@
+customer_id,gender,age,tenure_months,tenure_band,subscription_type,monthly_charges,total_charges,contract_type,support_tickets,payment_method,churn,churn_flag,segment,risk_score,risk_band,top_risk_driver,contact_priority,pts_contract,pts_tenure,pts_tickets
+CUST-1003,Female,29,6,0-6 months,Basic,49.99,299.94,Month-to-Month,5,UPI,Yes,1,New & High-Friction,100,High,Contract type,1,40,30,30
+CUST-1007,Female,23,3,0-6 months,Basic,49.99,149.97,Month-to-Month,6,Credit Card,Yes,1,New & High-Friction,100,High,Contract type,2,40,30,30
+CUST-1014,Male,26,2,0-6 months,Basic,49.99,99.98,Month-to-Month,5,UPI,Yes,1,New & High-Friction,100,High,Contract type,3,40,30,30
+CUST-1010,Male,27,4,0-6 months,Basic,49.99,199.96,Month-to-Month,4,UPI,Yes,1,New & High-Friction,90,High,Contract type,4,40,30,20
+CUST-1001,Female,34,12,7-12 months,Basic,49.99,599.88,Month-to-Month,3,Credit Card,Yes,1,Established Month-to-Month,80,High,Contract type,5,40,20,20
+CUST-1005,Female,41,8,7-12 months,Pro,79.99,639.92,Month-to-Month,4,Debit Card,Yes,1,Established Month-to-Month,80,High,Contract type,6,40,20,20
+CUST-1012,Male,33,14,13-24 months,Pro,79.99,1119.86,Month-to-Month,3,Debit Card,Yes,1,Established Month-to-Month,70,High,Contract type,7,40,10,20
+CUST-1002,Male,45,24,13-24 months,Pro,79.99,1919.76,One Year,1,Bank Transfer,No,0,Committed Long-Term,30,Low,Contract type,8,10,10,10
+CUST-1006,Male,31,18,13-24 months,Basic,49.99,899.82,One Year,2,UPI,No,0,Committed Mid-Term,30,Low,Contract type,9,10,10,10
+CUST-1009,Female,38,15,13-24 months,Pro,79.99,1199.85,One Year,2,Credit Card,No,0,Committed Mid-Term,30,Low,Contract type,10,10,10,10
+CUST-1013,Female,55,22,13-24 months,Basic,49.99,1099.78,One Year,1,Bank Transfer,No,0,Committed Mid-Term,30,Low,Contract type,11,10,10,10
+CUST-1008,Male,60,48,25+ months,Enterprise,149.99,7199.52,Two Year,1,Bank Transfer,No,0,Committed Long-Term,10,Low,Support tickets,12,0,0,10
+CUST-1015,Female,43,40,25+ months,Enterprise,149.99,5999.6,Two Year,1,Credit Card,No,0,Committed Long-Term,10,Low,Support tickets,13,0,0,10
+CUST-1004,Male,52,36,25+ months,Enterprise,149.99,5399.64,Two Year,0,Credit Card,No,0,Committed Long-Term,0,Low,None,14,0,0,0
+CUST-1011,Female,49,30,25+ months,Enterprise,149.99,4499.7,Two Year,0,Credit Card,No,0,Committed Long-Term,0,Low,None,15,0,0,0
