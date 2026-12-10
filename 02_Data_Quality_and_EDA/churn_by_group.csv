@@ -1,0 +1,21 @@
+dimension,group,customers,churned,avg_monthly_charges,churn_rate_pct,ci95_low_pct,ci95_high_pct
+contract_type,Month-to-Month,7,7,58.56,100.0,64.6,100.0
+contract_type,One Year,4,0,64.99,0.0,0.0,49.0
+contract_type,Two Year,4,0,149.99,0.0,0.0,49.0
+tenure_band,0-6 months,4,4,49.99,100.0,51.0,100.0
+tenure_band,13-24 months,5,1,67.99,20.0,3.6,62.4
+tenure_band,25+ months,4,0,149.99,0.0,0.0,49.0
+tenure_band,7-12 months,2,2,64.99,100.0,34.2,100.0
+subscription_type,Basic,7,5,49.99,71.4,35.9,91.8
+subscription_type,Enterprise,4,0,149.99,0.0,0.0,49.0
+subscription_type,Pro,4,2,79.99,50.0,15.0,85.0
+payment_method,Bank Transfer,3,0,93.32,0.0,0.0,56.2
+payment_method,Credit Card,6,2,104.99,33.3,9.7,70.0
+payment_method,Debit Card,2,2,79.99,100.0,34.2,100.0
+payment_method,UPI,4,3,49.99,75.0,30.1,95.4
+ticket_band,0 tickets,2,0,149.99,0.0,0.0,65.8
+ticket_band,1-2 tickets,6,0,93.32,0.0,0.0,39.0
+ticket_band,3-4 tickets,4,4,64.99,100.0,51.0,100.0
+ticket_band,5+ tickets,3,3,49.99,100.0,43.8,100.0
+gender,Female,8,4,82.49,50.0,21.5,78.5
+gender,Male,7,3,87.13,42.9,15.8,75.0

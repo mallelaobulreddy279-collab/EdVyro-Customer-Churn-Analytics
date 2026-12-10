@@ -1,0 +1,12 @@
+column,detected_type,non_null,missing,missing_pct,unique_values,min,max,example
+CustomerID,text/category,15,0,0.0,15,,,CUST-1001
+Gender,text/category,15,0,0.0,2,,,Female
+Age,integer,15,0,0.0,15,23,60,34
+TenureMonths,integer,15,0,0.0,15,2,48,12
+SubscriptionType,text/category,15,0,0.0,3,,,Basic
+MonthlyCharges,decimal,15,0,0.0,3,49.99,149.99,49.99
+TotalCharges,decimal,15,0,0.0,15,99.98,7199.52,599.88
+ContractType,text/category,15,0,0.0,3,,,Month-to-Month
+SupportTickets,integer,15,0,0.0,7,0,6,3
+PaymentMethod,text/category,15,0,0.0,4,,,Credit Card
+Churn,text/category,15,0,0.0,2,,,Yes

@@ -1,0 +1,16 @@
+check_id,rule,result
+V01,No missing values in any column,PASS
+V02,No fully duplicated rows,PASS
+V03,customer_id is unique and matches CUST-#### pattern,PASS
+V04,"gender in {Female, Male}",PASS
+V05,age between 18 and 100,PASS
+V06,tenure_months is a whole number >= 0,PASS
+V07,monthly_charges > 0,PASS
+V08,total_charges = monthly_charges x tenure_months (±0.01),PASS
+V09,"subscription_type in {Basic, Pro, Enterprise}",PASS
+V10,Each subscription_type has a single monthly price,PASS
+V11,"contract_type in {Month-to-Month, One Year, Two Year}",PASS
+V12,support_tickets is a whole number >= 0,PASS
+V13,"payment_method in {Credit Card, Debit Card, UPI, Bank Transfer}",PASS
+V14,"churn in {Yes, No}",PASS
+V15,"Contract length plausible vs tenure (One Year >= 12 mo, Two Year >= 24 mo)",PASS

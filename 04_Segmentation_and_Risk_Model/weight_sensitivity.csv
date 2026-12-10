@@ -1,0 +1,5 @@
+weights,top7_are_churners
+base 40/30/30,7
+contract-heavy,7
+tickets-heavy,7
+tenure-heavy,7

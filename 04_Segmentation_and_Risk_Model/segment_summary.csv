@@ -1,0 +1,5 @@
+segment,customers,churned,churn_rate_pct,avg_tenure_months,avg_tickets,avg_age,mrr,avg_monthly_charge
+New & High-Friction,4,4,100.0,3.8,5.0,26.2,200.0,50.0
+Established Month-to-Month,3,3,100.0,11.3,3.3,36.0,210.0,70.0
+Committed Mid-Term,3,0,0.0,18.3,1.7,41.3,180.0,60.0
+Committed Long-Term,5,0,0.0,35.6,0.6,49.8,680.0,136.0

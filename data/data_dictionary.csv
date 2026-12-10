@@ -1,0 +1,23 @@
+field,type,definition,example,source
+customer_id,text,"Synthetic unique customer identifier, format CUST-####. Never aggregate or use as a model input.",CUST-1001,Raw: CustomerID
+gender,category,Customer gender as recorded: Female or Male.,Female,Raw: Gender
+age,integer (years),Customer age. Valid range checked: 18–100.,34,Raw: Age
+tenure_months,integer (months),Completed months since signup.,12,Raw: TenureMonths
+tenure_band,category (derived),0-6 months · 7-12 months · 13-24 months · 25+ months.,7-12 months,Derived from tenure_months
+subscription_type,category,"Plan: Basic (49.99), Pro (79.99) or Enterprise (149.99) per month.",Basic,Raw: SubscriptionType
+monthly_charges,"decimal (INR, assumed)",Fixed monthly price of the plan. Currency assumed INR per the EdVyro field guide; the file has no currency symbol.,49.99,Raw: MonthlyCharges
+total_charges,"decimal (INR, assumed)","Lifetime billed amount = monthly_charges x tenure_months (validated, tolerance 0.01).",599.88,Raw: TotalCharges
+expected_total_charges,decimal (derived),monthly_charges x tenure_months; used to reconcile total_charges.,599.88,Derived
+total_charges_gap,decimal (derived),total_charges minus expected_total_charges. 0.00 for every row.,0.00,Derived
+contract_type,category,"Month-to-Month, One Year or Two Year.",Month-to-Month,Raw: ContractType
+support_tickets,integer,Number of support tickets raised. 0–6 in this sample.,3,Raw: SupportTickets
+ticket_band,category (derived),0 tickets · 1-2 tickets · 3-4 tickets · 5+ tickets.,3-4 tickets,Derived from support_tickets
+payment_method,category,"Credit Card, Debit Card, UPI or Bank Transfer.",Credit Card,Raw: PaymentMethod
+churn,category,Yes = customer left in the observation period; No = still active.,Yes,Raw: Churn
+churn_flag,integer 0/1 (derived),"1 if churn = Yes, else 0. Used for all churn-rate calculations.",1,Derived from churn
+segment,"category (derived, Task 4)",New & High-Friction · Established Month-to-Month · Committed Mid-Term · Committed Long-Term.,Established Month-to-Month,Task 4 rules
+risk_score,"integer 0–100 (derived, Task 4)",Additive rule score: contract (max 40) + tenure (max 30) + support tickets (max 30).,80,Task 4 rules
+risk_band,"category (derived, Task 4)",High ≥ 60 · Medium 35–59 · Low < 35.,High,Task 4 rules
+top_risk_driver,"category (derived, Task 4)","The factor contributing the most points to the score (ties resolved in the order contract, tenure, tickets).",Contract type,Task 4 rules
+contact_priority,"integer (derived, Task 4)",1 = contact first. Rank of risk_score (ties broken by file order).,5,Task 4 rules
+pts_contract / pts_tenure / pts_tickets,"integer (derived, Task 4)",Points each factor adds to risk_score.,40 / 20 / 20,Task 4 rules

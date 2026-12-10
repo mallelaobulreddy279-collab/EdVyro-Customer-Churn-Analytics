@@ -1,0 +1,13 @@
+step,column,rows_affected,action,rationale
+1,all text columns,0,Stripped leading/trailing whitespace,Prevents 'UPI ' and 'UPI' being counted as different categories. 0 cells needed changes.
+2,"Age, TenureMonths, SupportTickets, MonthlyCharges, TotalCharges",15,Converted text to integer / 2-decimal numeric,"Needed for arithmetic; conversion raised no errors, so there were no non-numeric entries."
+3,Gender,0,Standardised capitalisation of category labels,Consistent labels for grouping; values were already consistent.
+4,SubscriptionType,0,Standardised capitalisation of category labels,Consistent labels for grouping; values were already consistent.
+5,ContractType,0,Standardised capitalisation of category labels,Consistent labels for grouping; values were already consistent.
+6,PaymentMethod,0,Standardised capitalisation of category labels,Consistent labels for grouping; values were already consistent.
+7,churn_flag,15,"Created churn_flag (Yes=1, No=0) from Churn",Numeric target makes rates and means straightforward.
+8,all columns,11,Renamed columns to snake_case,"Readable, tool-friendly names (SQL, Power BI, Python)."
+9,"tenure_band, ticket_band",15,Added tenure and support-ticket bands,Small groups are easier to compare than raw numbers; band edges are documented in the data dictionary.
+10,"expected_total_charges, total_charges_gap",15,Added monthly_charges x tenure_months and the gap to total_charges,Reconciliation check used in the validation step.
+11,—,0,"No rows removed, imputed or edited","Audit found no missing, duplicate, impossible or inconsistent records."
+12,"age, tenure_months, monthly_charges, total_charges, support_tickets",0,IQR (1.5x) and z-score checks flagged 0 rows; nothing removed or capped,"Extremes (e.g. Enterprise 149.99) are legitimate plan prices; with n = 15 a z-score above 3 is almost impossible, so IQR plus business logic was used."

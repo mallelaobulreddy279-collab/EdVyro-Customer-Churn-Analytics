@@ -1,0 +1,6 @@
+column,q1,q3,lower_fence,upper_fence,iqr_flags,z_gt_3_flags,flagged_customers,decision
+age,30.0,47.0,4.5,72.5,0,0,—,No outliers — plausible adult ages (23-60)
+tenure_months,7.0,27.0,-23.0,57.0,0,0,—,No outliers — tenure 2-48 months
+monthly_charges,49.99,114.99000000000001,-47.51,212.49,0,0,—,No outliers — highest value 149.99 is the fixed Enterprise list price
+total_charges,449.90999999999997,3209.73,-3689.82,7349.46,0,0,—,"No outliers — highest value 7,199.52 equals 149.99 x 48 months"
+support_tickets,1.0,4.0,-3.5,8.5,0,0,—,No outliers — 0 to 6 tickets
